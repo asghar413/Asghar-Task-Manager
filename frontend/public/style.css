@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  display: flex;
+  background: #f9fafc;
+  color: #1a1a1a;
+}
+
+.sidebar {
+  width: 240px;
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+.logo {
+  color: #5b5ce2;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.menu li, .admin-menu li {
+  list-style: none;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  color: #555;
+}
+
+.menu li.active, .menu li:hover {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.admin-menu {
+  margin-top: 3rem;
+}
+
+.admin-menu h4 {
+  color: #888;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.logged-in {
+  font-size: 0.85rem;
+  margin-top: 1rem;
+  color: #777;
+}
+
+.logged-in span {
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.main {
+  flex: 1;
+  padding: 1.5rem 2rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header input {
+  width: 40%;
+  padding: 0.6rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profile .notif {
+  font-size: 1.2rem;
+  position: relative;
+}
+
+.profile .notif sup {
+  position: absolute;
+  top: -5px;
+  right: -8px;
+  background: red;
+  color: white;
+  font-size: 10px;
+  border-radius: 50%;
+  padding: 2px 4px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.user img {
+  border-radius: 50%;
+}
+
+.user h4 {
+  font-size: 0.9rem;
+}
+
+.user p {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.new-project {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dashboard h1 {
+  margin-top: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.stats {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.stat {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.stat.purple h3 { color: #5b5ce2; }
+.stat.green h3 { color: #22c55e; }
+.stat.yellow h3 { color: #f59e0b; }
+.stat.red h3 { color: #ef4444; }
+
+.grid {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.tasks-overview, .recent-tasks, .projects, .team {
+  background: #fff;
+  flex: 1;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.recent-tasks ul, .projects ul, .team ul {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.recent-tasks li, .projects li, .team li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+}
+
+.status {
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  color: white;
+}
+
+.status.inprogress { background: #f59e0b; }
+.status.completed { background: #22c55e; }
+.status.overdue { background: #ef4444; }
+.status.todo { background: #9ca3af; }
+
+.bar {
+  height: 6px;
+  border-radius: 4px;
+}
+
+.bar.purple { background: #5b5ce2; }
+.bar.blue { background: #3b82f6; }
+.bar.green { background: #22c55e; }
+.bar.orange { background: #f97316; }
+
+.team li img {
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.team li span {
+  font-size: 0.8rem;
+  color: #777;
+  margin-left: auto;
+}
+
+.chart {
+  width: 100%;
+  height: 200px;
+  background: conic-gradient(#22c55e 0% 28%, #f59e0b 28% 64%, #9ca3af 64% 85%, #ef4444 85% 100%);
+  border-radius: 50%;
+}
